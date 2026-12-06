@@ -128,7 +128,7 @@ function MyComplaints() {
         }
 
         const response = await fetch(
-          'https://campuscare-1-9rlq.onrender.com/api/complaints/my',
+          'https://campuscare-mo3q.onrender.com/api/complaints/my',
           {
             headers: {
               Authorization: `Bearer ${token}`
@@ -281,3 +281,4 @@ function MyComplaints() {
 }
 
 export default MyComplaints
+

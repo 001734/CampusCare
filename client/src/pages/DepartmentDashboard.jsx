@@ -3,7 +3,7 @@ import { useEffect, useState, useCallback } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import '../App.css'
 
-const API = 'https://campuscare-1-9rlq.onrender.com/api'
+const API = 'https://campuscare-mo3q.onrender.com/api'
 
 async function readResponse(response) {
   const text = await response.text()
@@ -440,3 +440,4 @@ function DepartmentDashboard() {
 }
 
 export default DepartmentDashboard
+

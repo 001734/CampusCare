@@ -133,7 +133,7 @@ function NewComplaint() {
       setLoading(true)
 
       const response = await fetch(
-        'https://campuscare-1-9rlq.onrender.com/api/complaints/submit',
+        'https://campuscare-mo3q.onrender.com/api/complaints/submit',
         {
           method: 'POST',
           headers: {
@@ -349,3 +349,4 @@ function NewComplaint() {
 }
 
 export default NewComplaint
+

@@ -16,7 +16,7 @@ function StudentDashboard() {
       const token = localStorage.getItem('campuscareToken')
 
       const response = await fetch(
-        'https://campuscare-1-9rlq.onrender.com/api/complaints/my',
+        'https://campuscare-mo3q.onrender.com/api/complaints/my',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -220,3 +220,4 @@ function StudentDashboard() {
 }
 
 export default StudentDashboard
+

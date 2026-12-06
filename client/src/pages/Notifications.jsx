@@ -17,7 +17,7 @@ function Notifications() {
       setError("");
 
       const response = await fetch(
-        "https://campuscare-1-9rlq.onrender.com/api/notifications",
+        "https://campuscare-mo3q.onrender.com/api/notifications",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -46,7 +46,7 @@ function Notifications() {
   const markAsRead = async (notificationId) => {
     try {
       const response = await fetch(
-        `https://campuscare-1-9rlq.onrender.com/api/notifications/${notificationId}/read`,
+        `https://campuscare-mo3q.onrender.com/api/notifications/${notificationId}/read`,
         {
           method: "PUT",
           headers: {
@@ -78,7 +78,7 @@ function Notifications() {
       setUpdating(true);
 
       const response = await fetch(
-        "https://campuscare-1-9rlq.onrender.com/api/notifications/read-all",
+        "https://campuscare-mo3q.onrender.com/api/notifications/read-all",
         {
           method: "PUT",
           headers: {
@@ -204,3 +204,4 @@ function Notifications() {
 }
 
 export default Notifications;
+
