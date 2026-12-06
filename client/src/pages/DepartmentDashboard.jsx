@@ -3,7 +3,7 @@ import { useEffect, useState, useCallback } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import '../App.css'
 
-const API = 'http://localhost:5000/api'
+const API = 'https://campuscare-1-9rlq.onrender.com/api'
 
 async function readResponse(response) {
   const text = await response.text()

@@ -128,7 +128,7 @@ function MyComplaints() {
         }
 
         const response = await fetch(
-          'http://localhost:5000/api/complaints/my',
+          'https://campuscare-1-9rlq.onrender.com/api/complaints/my',
           {
             headers: {
               Authorization: `Bearer ${token}`
