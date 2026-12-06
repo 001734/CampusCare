@@ -3,7 +3,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import '../App.css'
 
-const API = 'https://campuscare-mo3q.onrender.com/api'
+const API = 'https://campuscare-1-9rlq.onrender.com/api'
 
 // Safely read JSON and report server errors clearly.
 const readJson = async (response) => {

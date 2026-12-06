@@ -22,7 +22,7 @@ function ComplaintDetails() {
         }
 
         const response = await fetch(
-          `https://campuscare-mo3q.onrender.com/api/complaints/${id}`,
+          `https://campuscare-1-9rlq.onrender.com/api/complaints/${id}`,
           {
             headers: {
               Authorization: `Bearer ${token}`

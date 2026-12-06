@@ -220,7 +220,7 @@
 //     try {
 //       setLoading(true);
 
-//       const response = await fetch("https://campuscare-mo3q.onrender.com/api/auth/login", {
+//       const response = await fetch("https://campuscare-1-9rlq.onrender.com/api/auth/login", {
 //         method: "POST",
 //         headers: {
 //           "Content-Type": "application/json",
@@ -332,7 +332,7 @@ function Login() {
     setLoading(true);
 
     try {
-      const response = await fetch("https://campuscare-mo3q.onrender.com/api/auth/login", {
+      const response = await fetch("https://campuscare-1-9rlq.onrender.com/api/auth/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, password }),
