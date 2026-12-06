@@ -10,7 +10,19 @@ const notificationRoutes = require('./routes/notificationRoutes');
 
 // Middleware
 app.use(cors({
-    origin: 'http://localhost:5173'
+    origin: (origin, callback) => {
+        const allowedOrigins = [
+            'http://localhost:5173',
+            process.env.CLIENT_URL
+        ].filter(Boolean);
+
+        if (!origin || allowedOrigins.includes(origin)) {
+            callback(null, true);
+        } else {
+            callback(new Error('Not allowed by CORS'));
+        }
+    }
+}));
 }));
 
 app.use(express.json());
